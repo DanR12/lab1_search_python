@@ -1,0 +1,16 @@
+# Word-документи (обидва регістри, бо розширення у верхньому — .DOCX) і тимчасові файли
+Lab 1.DOCX
+*.docx
+*.DOCX
+~$*
+
+# Кеш Python і віртуальне середовище
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Локальні налаштування IDE та Windows
+.vscode/
+Thumbs.db
+desktop.ini

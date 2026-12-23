@@ -1,0 +1,17 @@
+{
+  "description": "FPGA/ASIC Floorplanning benchmark: 5 IP-модулів та 5 сигнальних шин",
+  "blocks": [
+    {"id": "CPU_CORE", "width": 4, "height": 3},
+    {"id": "SRAM_L1",  "width": 3, "height": 3},
+    {"id": "DSP_MAC",  "width": 3, "height": 2},
+    {"id": "DMA_CTRL", "width": 2, "height": 2},
+    {"id": "UART_IO",  "width": 2, "height": 1}
+  ],
+  "nets": [
+    {"id": "NET_SYS_BUS",  "blocks": ["CPU_CORE", "SRAM_L1", "DMA_CTRL"], "weight": 2.0},
+    {"id": "NET_DSP_LINK", "blocks": ["CPU_CORE", "DSP_MAC"],             "weight": 1.5},
+    {"id": "NET_MEM_DMA",  "blocks": ["SRAM_L1", "DMA_CTRL"],             "weight": 1.5},
+    {"id": "NET_PERIPH",   "blocks": ["DMA_CTRL", "UART_IO"],             "weight": 1.0},
+    {"id": "NET_CLK_SYNC", "blocks": ["CPU_CORE", "UART_IO"],             "weight": 1.0}
+  ]
+}

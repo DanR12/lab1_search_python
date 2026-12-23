@@ -1,0 +1,19 @@
+chip:
+  width: 10
+  height: 10
+
+objective:
+  area_weight: 1.0      # Ваговий коефіцієнт площі обмежувального прямокутника (alpha)
+  hpwl_weight: 1.5      # Ваговий коефіцієнт довжини зв'язків HPWL (beta)
+
+algorithms:
+  hill_climbing:
+    max_iterations: 200
+  simulated_annealing:
+    initial_temp: 120.0
+    cooling_rate: 0.92
+    min_temp: 0.1
+    steps_per_temp: 25
+    seed: 42
+  astar:
+    max_expansions: 50000
